@@ -19,3 +19,8 @@ python -m py_compile app.py adb_helper.py i18n.py
 python -m unittest discover -s tests -v
 .\build_exe.ps1
 ```
+
+## Repository
+- **GitHub (Public):** `https://github.com/phonenyinge-art/GSF_ID_Tool`
+- **Releases:** `dist\GSF_ID_Tool.exe` attached to GitHub Releases (`v1.0.0+`).
+
